@@ -18,7 +18,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q site.zip -d site
+      - name: Unzip the newest build artifact
+        run: |
+          set -e
+          f=$(ls site-*.zip 2>/dev/null | sort | tail -1)
+          echo "deploying $f"
+          rm -rf site && mkdir site
+          unzip -q "$f" -d site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
