@@ -4,18 +4,10 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
+  contents: write
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Unzip the newest build artifact
@@ -25,10 +17,19 @@ jobs:
           echo "deploying $f"
           rm -rf site && mkdir site
           unzip -q "$f" -d site
-      # pinned pair, exact versions, 2026-12-16: v3 upload fed a v4 deploy and the
-      # deploy step stopped seeing the artifact (run 15, run 16)
-      - uses: actions/upload-pages-artifact@v5.0.0
-        with:
-          path: site
-      - id: deployment
-        uses: actions/deploy-pages@v5.0.1
+      # 2026-12-16: the Pages artifact path (upload-pages-artifact + deploy-pages)
+      # failed three times with "No artifacts named github-pages were found" on a
+      # run that had the artifact, on both v3/v4 and the pinned v5 pair. Publishing
+      # to a gh-pages branch instead; Pages source is set to that branch.
+      - name: Publish to gh-pages
+        run: |
+          set -e
+          cd site
+          git init -q
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "deploy ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
