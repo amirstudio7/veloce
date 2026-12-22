@@ -1,0 +1,2146 @@
+[
+ {
+  "slug": "porsche-911-gt3-rs",
+  "model": "Porsche 911 GT3 RS",
+  "images": [
+   {
+    "file": "/cars/porsche-911-gt3-rs/03.webp",
+    "small": "/cars/porsche-911-gt3-rs/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQBACdASoYABIAPu1uq1CppqOiqAqpMB2JZwDMWAq2ETnqlhxeIenT16Y7BgAA7onTUs5ZD1SwtJWkc/fum6AtWQk5vp7CTP/zBxpq6LlN0PqAAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Porsche 911 GT3 RS — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS,_Auto_2024,_Zurich_(PANA0855).jpg"
+   },
+   {
+    "file": "/cars/porsche-911-gt3-rs/05.webp",
+    "small": "/cars/porsche-911-gt3-rs/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOkBLhTFjTDssIljc0NWQAA/s9KFsoXhFM/bZYPpO02zOgQLypQu0wGfJdbzvoV9HS6IIcyTpsBNDbJG2qTnobDjlLvNQhwIwAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Porsche 911 GT3 RS — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3,_EMS_2024,_Essen_(P1031698).jpg"
+   },
+   {
+    "file": "/cars/porsche-911-gt3-rs/01.webp",
+    "small": "/cars/porsche-911-gt3-rs/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQBACdASoYABIAPuVgpU2pJaOiMAwBIByJZQDGfBtgAODURxVm9C9iXcz+mAnjgAD+6RqLt3pEdaGZ1BO27fWvJQ0n0/EiNMnTFvZy6PN/D+dAk3HSRDUd9S+27Yg1ZBhIAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Porsche 911 GT3 RS — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(992,_2023)_(53619874645).jpg"
+   },
+   {
+    "file": "/cars/porsche-911-gt3-rs/02.webp",
+    "small": "/cars/porsche-911-gt3-rs/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASoYABIAPu1qr1AppiSiqAqpMB2JZwAAGTRXamng7JK1qHGfC6IbQ1RC7AAA/ocfWnkVLfS+g1ID0tlPiZ8f2FMS7VQHEkau3l70Ytf+bZfsPCfyr0TrrF02mT53m5rY20EhXx0wJOAVQAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Porsche 911 GT3 RS — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(992,_2023)_(53626901741).jpg"
+   },
+   {
+    "file": "/cars/porsche-911-gt3-rs/04.webp",
+    "small": "/cars/porsche-911-gt3-rs/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwBACdASoYABIAPu1mp02ppaOiMBgMATAdiWMAxNgQMWJdG0ge1SX72U3aNHs/AoAA/s3QT42YRHlx8gcOltt9nPrSuK9ZQUXM07ZH+I+/dOVt/u7chPrlxFEUFEOhDtvdpbyhBYFOqnAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Porsche 911 GT3 RS — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3,_EMS_2024,_Essen_(P1031735).jpg"
+   }
+  ],
+  "card": {
+   "index": 1,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "porsche-911-turbo-s",
+  "model": "Porsche 911 Turbo S",
+  "images": [
+   {
+    "file": "/cars/porsche-911-turbo-s/01.webp",
+    "small": "/cars/porsche-911-turbo-s/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAgCdASoYAA4AA4BaJZQC06EDfRnzj88L3JWUQMQAAPwrQT/WlOzeJCr81S0BOo2RqRIbMhnfqUFb17uUtcnGa2sft0goQDpzhCAA",
+    "w": 1600,
+    "h": 963,
+    "role": "exterior",
+    "alt": "Porsche 911 Turbo S — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_(992)_Turbo_S_Convertible.jpg"
+   },
+   {
+    "file": "/cars/porsche-911-turbo-s/02.webp",
+    "small": "/cars/porsche-911-turbo-s/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABMAPt1YpE2opSOiN/qoARAbiWcAvzgbdKxUs+QcL24JKIAA9mWbk71CJTmcHWRygk+YEkd0QpffHtG6eiYvnwYItWfzgq0PL3xmKQBe3AIwOYkPHwAA",
+    "w": 1600,
+    "h": 1280,
+    "role": "exterior",
+    "alt": "Porsche 911 Turbo S — exterior view",
+    "credit": "OWS Photography",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_(992)_Greater_Toronto_Area,_Canada.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "porsche-taycan-turbo-s",
+  "model": "Porsche Taycan Turbo S",
+  "images": [
+   {
+    "file": "/cars/porsche-taycan-turbo-s/05.webp",
+    "small": "/cars/porsche-taycan-turbo-s/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYAA0APu1iqk2ppaQiMAgBMB2JZACdMoABd6RfRqvrh72lrAAA/uy80sFy8cAkuVQgEzOSdfIGeykfd3dOXhQaBHgMX62kS6cpPH1Eb2K4CqNXuHOAAA==",
+    "w": 1600,
+    "h": 849,
+    "role": "exterior",
+    "alt": "Porsche Taycan Turbo S — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_Cross_Turismo_Rear.jpg"
+   },
+   {
+    "file": "/cars/porsche-taycan-turbo-s/01.webp",
+    "small": "/cars/porsche-taycan-turbo-s/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABAALrV2u12jqampiYC0SxgF2AId8drAKwbS80BrdnoZAAD++GAywoTZhFZY35HlrSHf3t4DhfrcT36WDDMXhVKvRscca51V0bGTRKxdfAAA",
+    "w": 1600,
+    "h": 1063,
+    "role": "exterior",
+    "alt": "Porsche Taycan Turbo S — exterior view",
+    "credit": "Rutger van der Maar from Leiden, The Netherlands",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(48769113873).jpg"
+   },
+   {
+    "file": "/cars/porsche-taycan-turbo-s/02.webp",
+    "small": "/cars/porsche-taycan-turbo-s/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPu1kqk2ppaQiMAgBMB2JZwAAW8/MctKq2JYY5YAA/u7Z7cOhe/0FZs5zE/lqfNjjC6w6q02QnJ3TiBGCHJQ9FWLeLkarGA8XHwxgDKAAAAA=",
+    "w": 1600,
+    "h": 1093,
+    "role": "exterior",
+    "alt": "Porsche Taycan Turbo S — exterior view",
+    "credit": "Rutger van der Maar from Leiden, The Netherlands",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(48769973948).jpg"
+   },
+   {
+    "file": "/cars/porsche-taycan-turbo-s/03.webp",
+    "small": "/cars/porsche-taycan-turbo-s/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAA8APu1krU2ppaSiMAgBMB2JZwAAW9GFVtQAK0vaAAD+7QqpTfanQAfETfSCsJykmnO1jlbyBsSNjy9Po0zU0f8HIIbfKoOgVMLQOXc/IdjUKwGpln0l9v0AAA==",
+    "w": 1600,
+    "h": 1033,
+    "role": "exterior",
+    "alt": "Porsche Taycan Turbo S — exterior view",
+    "credit": "Rutger van der Maar from Leiden, The Netherlands",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(48769974448).jpg"
+   },
+   {
+    "file": "/cars/porsche-taycan-turbo-s/04.webp",
+    "small": "/cars/porsche-taycan-turbo-s/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBQCdASoYABEAPu1qrlCppaQiqAqpMB2JZwDN/A3FgzbZ1cGXmSoqio39j0QP7PAAAP4jawW8aSoYHOiIEdKAgtjtctDeWD2m/QPzOQi2bXpIsIw5yEVwMALyHt0ogWR7/6YiMyi61gAA",
+    "w": 1600,
+    "h": 1133,
+    "role": "exterior",
+    "alt": "Porsche Taycan Turbo S — exterior view",
+    "credit": "Rutger van der Maar from Leiden, The Netherlands",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_Turbo_S_(48769974903).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "porsche-718-cayman-gt4-rs",
+  "model": "Porsche 718 Cayman GT4 RS",
+  "images": [
+   {
+    "file": "/cars/porsche-718-cayman-gt4-rs/01.webp",
+    "small": "/cars/porsche-718-cayman-gt4-rs/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYAA0APu1mqk2ppaQiMAgBMB2JZwDA3B05MFZly/zWQAD+ulaemnaEVmYRXLM4U8pQ5OxXZbUk1kVvpBfTYLUWZ83js+h1ZbtX/bSYAAA=",
+    "w": 1600,
+    "h": 889,
+    "role": "exterior",
+    "alt": "Porsche 718 Cayman GT4 RS — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_Weissach_Package.jpg"
+   },
+   {
+    "file": "/cars/porsche-718-cayman-gt4-rs/02.webp",
+    "small": "/cars/porsche-718-cayman-gt4-rs/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwBACdASoYABAAPu1kqk4ppaQiMAgBMB2JbACdMoMYADwkSe29GhGX5viv9WAAANTTKyM23ktfhaac3WmI/sklo1bVd0lOtOrzFCtyFwNrJhw82YVcdIEay1fSQ8pErJnacfu2Lap6YAAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Porsche 718 Cayman GT4 RS — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manthey_Porsche_GT4_RS,_EMS_23,_Essen_(P1160647-RR).jpg"
+   },
+   {
+    "file": "/cars/porsche-718-cayman-gt4-rs/03.webp",
+    "small": "/cars/porsche-718-cayman-gt4-rs/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoYAA8APu1iqk4ppaQiMAgBMB2JbACdMoAC20d5MQYNmsFPNmzgAP6pmsX5Qft2YcsYcJhDv7PpP27dNa3XwKrvlhehIq8GjUCKe964UrTEZXkpZY7hXxhsjiQXMJ6cfvidwAAA",
+    "w": 1600,
+    "h": 1027,
+    "role": "exterior",
+    "alt": "Porsche 718 Cayman GT4 RS — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_Weissach_Yellow.jpg"
+   },
+   {
+    "file": "/cars/porsche-718-cayman-gt4-rs/04.webp",
+    "small": "/cars/porsche-718-cayman-gt4-rs/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoYAA4APu1kqk4ppaQiMAgBMB2JaACdAGo4V014P7Qw1O5fAADeVm7zHM39lu/pd+w+ugk4p7AViq83Tj/16RjAVrD+75v8yM7gxh9S73A0V+Bk+Q8CywjPanfJmtlmn3DAAA==",
+    "w": 1600,
+    "h": 908,
+    "role": "exterior",
+    "alt": "Porsche 718 Cayman GT4 RS — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_Weissach.jpg"
+   },
+   {
+    "file": "/cars/porsche-718-cayman-gt4-rs/05.webp",
+    "small": "/cars/porsche-718-cayman-gt4-rs/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoYAA8APu1Ct1apoqakGAEwHYlkAABRA1w61pIFnIAAAP2CT1ekthblg5dAicbnHIDT/umrDso1INyjKG44obyuVEfUGF8v1ORTcAAA",
+    "w": 1600,
+    "h": 976,
+    "role": "exterior",
+    "alt": "Porsche 718 Cayman GT4 RS — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Porsche_718_Cayman_GT4_RS_BS_O24.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "ferrari-296-gtb",
+  "model": "Ferrari 296 GTB",
+  "images": [
+   {
+    "file": "/cars/ferrari-296-gtb/01.webp",
+    "small": "/cars/ferrari-296-gtb/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYAAwAPu1oqk6ppiQiMAgBMB2JQBOgBDsETuBvG8h8MAD+qg7tUHjhEIwhHjedzWmYL5L3cgaL8y4v4Kk7IaPajzmrVv5ZMhopuAWVgY9OQAAA",
+    "w": 1600,
+    "h": 798,
+    "role": "exterior",
+    "alt": "Ferrari 296 GTB — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_1X7A6377.jpg"
+   },
+   {
+    "file": "/cars/ferrari-296-gtb/02.webp",
+    "small": "/cars/ferrari-296-gtb/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAAoAPu1orU6ppiSiMAgBMB2JQBOgBEP0ycmY5q52QDAA/tDpXGPlLSfHBfytTKJEL1fDyaif0G8KXy8oPYJhy4Em0203haKRca65HoAAAA==",
+    "w": 1600,
+    "h": 692,
+    "role": "exterior",
+    "alt": "Ferrari 296 GTB — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_1X7A6379.jpg"
+   },
+   {
+    "file": "/cars/ferrari-296-gtb/03.webp",
+    "small": "/cars/ferrari-296-gtb/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoYABAALrV2u12jqampiYC0SzgGUAHsSX/9ocengayQAP6tmcxsZDWaH8XdAG2nGAnPzNwJodWRR2sx3GSR8UFukwbQLtDwpUJKGgXLlATqwAAA",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Ferrari 296 GTB — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_IMG_8865.jpg"
+   },
+   {
+    "file": "/cars/ferrari-296-gtb/04.webp",
+    "small": "/cars/ferrari-296-gtb/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYAA4APu1krU2ppaSiMAgBMB2JZwAAT9KJvQIjopzJd3NAAAD+wXsco+Z83rNpHO085jADu4CaHd3V+cD4OnA2gCZL5tNnLVL3O5fTjk8yAAAA",
+    "w": 1600,
+    "h": 924,
+    "role": "exterior",
+    "alt": "Ferrari 296 GTB — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_IMG_8865_(cropped).jpg"
+   },
+   {
+    "file": "/cars/ferrari-296-gtb/05.webp",
+    "small": "/cars/ferrari-296-gtb/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoYAA4APu1mq04ppaQiMAgBMB2JQBhQBC2RLBHYHoJ4SaY8OFAA/r3v6PwNpgO88ymsZLQuVPLwh7HWdsTp2kQyYaVRyrZ7ELyO9AvSbUJoAA==",
+    "w": 1600,
+    "h": 933,
+    "role": "exterior",
+    "alt": "Ferrari 296 GTB — exterior view",
+    "credit": "Calreyn88",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_3.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "ferrari-roma",
+  "model": "Ferrari Roma",
+  "images": [
+   {
+    "file": "/cars/ferrari-roma/02.webp",
+    "small": "/cars/ferrari-roma/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAAsAPu1orU6ppiSiMAgBMB2JZwAANhUUdyHrvxr7YYAA/kCiBnru+7+MxYiaGGjzwju5tMExGvh92ySwFwZZ01t9gIvcWW8eXgAA",
+    "w": 1600,
+    "h": 739,
+    "role": "exterior",
+    "alt": "Ferrari Roma — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_1X7A0309.jpg"
+   },
+   {
+    "file": "/cars/ferrari-roma/03.webp",
+    "small": "/cars/ferrari-roma/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYABAALrV2u12jqampiYC0SgCsAEQ/Si6otd6UzO4USAAA/kTLqY518ro0Y/Cl3IkJW4utsFKRNqXW+xpDC3Hqed5LCy2vbpqVxQAA",
+    "w": 1600,
+    "h": 1068,
+    "role": "exterior",
+    "alt": "Ferrari Roma — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_Spider_Auto_Zuerich_2023_1X7A1455.jpg"
+   },
+   {
+    "file": "/cars/ferrari-roma/01.webp",
+    "small": "/cars/ferrari-roma/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoYAA0APu1kqk2ppaQiMAgBMB2JZwDE2BtgX/sSWaZ1SAAA/njSXanOV9lqVKGG/yPPyNWsGqD/9yD5puDELMYf0u5axXYQun7olUYzX+yJQAAA",
+    "w": 1600,
+    "h": 890,
+    "role": "exterior",
+    "alt": "Ferrari Roma — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_Auto_Zuerich_2021_IMG_0414.jpg"
+   },
+   {
+    "file": "/cars/ferrari-roma/04.webp",
+    "small": "/cars/ferrari-roma/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYABAAPu1orU2ppqSiMAgBMB2JaQAAUovvWu1VuSC3WAD+0Qz2SYFKIsNlZajsXadU7ntyxYJvGwLKq3YNx3wz6FweBu8O/IQvgFAA",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Ferrari Roma — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_IMG_9620.jpg"
+   },
+   {
+    "file": "/cars/ferrari-roma/05.webp",
+    "small": "/cars/ferrari-roma/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAARqhNkROf/QSV1JLgAP0xszG3DdarRgqFbsKuFkUqY+PcZ17bTfsqrRBrmIuHguGrQoAAAA==",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Ferrari Roma — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Roma_IMG_9627.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "ferrari-purosangue",
+  "model": "Ferrari Purosangue",
+  "images": [
+   {
+    "file": "/cars/ferrari-purosangue/05.webp",
+    "small": "/cars/ferrari-purosangue/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAgCdASoYABAAA4BaJZwAAmi6Q4KqbhVVexAAAP7PYycZY+hHOO0bj/mc/KNZwiwn+IGSwSVmWb5rWnkCbDb8OpJhAIAA",
+    "w": 1600,
+    "h": 1069,
+    "role": "exterior",
+    "alt": "Ferrari Purosangue — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_DSC_7008.jpg"
+   },
+   {
+    "file": "/cars/ferrari-purosangue/01.webp",
+    "small": "/cars/ferrari-purosangue/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA0APu1mqk2ppaQiMAgBMB2JZQAAPC9aC4yeCUyVQAD+3DZb/qQrMrGpl4nVFvCgAl2hhqbsKPV/ula7aCOY2Cz+h2dLZ+ZHlETI2AAAAA==",
+    "w": 1600,
+    "h": 893,
+    "role": "exterior",
+    "alt": "Ferrari Purosangue — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_IMG_9554.jpg"
+   },
+   {
+    "file": "/cars/ferrari-purosangue/02.webp",
+    "small": "/cars/ferrari-purosangue/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYABAAPu1kqk2ppaQiMAgBMB2JYwC7AB6F7VmLRx9Oygt8AAD+owLxPOQPHumni8xqX70ZS3P8P7tVeBucOvd6FKGEB871MIADXkl7OpnsZ2PeAAA=",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Ferrari Purosangue — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_IMG_9550.jpg"
+   },
+   {
+    "file": "/cars/ferrari-purosangue/03.webp",
+    "small": "/cars/ferrari-purosangue/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYABAAPu1orU2ppqSiMAgBMB2JZQAAUBIywHGrcFniKWAAAP67uk3BuqmzbF8IyGbaxwMvx+3GaByjgbBtVT0lp/gnbWTSeFcsxBoK1cDAi+kvjNjDOnOAAAA=",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Ferrari Purosangue — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_IMG_9563.jpg"
+   },
+   {
+    "file": "/cars/ferrari-purosangue/04.webp",
+    "small": "/cars/ferrari-purosangue/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYAA4APu1orU6ppiSiMAgBMB2JZwC/OBZ22noYJL/YDy74AMLODR6SKPJdhD42z8dbLuGYb16rnMO/Q2MJaPsnDP0kIyIftticCwAA",
+    "w": 1600,
+    "h": 940,
+    "role": "exterior",
+    "alt": "Ferrari Purosangue — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_IMG_2488.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "lamborghini-huracan-sterrato",
+  "model": "Lamborghini Huracán Sterrato",
+  "images": [
+   {
+    "file": "/cars/lamborghini-huracan-sterrato/01.webp",
+    "small": "/cars/lamborghini-huracan-sterrato/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoYAA4APu1orU2ppqSiMAgBMB2JZQAAW8LUC+o90ukgAAD+uOAEnt4g90iL2alP4Ge3Gq3OE03WhyoDr0KSAlirfdPjEw/NZ7h6C3T1tgAAAA==",
+    "w": 1600,
+    "h": 908,
+    "role": "exterior",
+    "alt": "Lamborghini Huracán Sterrato — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Hurac%C3%A1n_Sterrato_in_Balloon_White,_front_left.jpg"
+   },
+   {
+    "file": "/cars/lamborghini-huracan-sterrato/02.webp",
+    "small": "/cars/lamborghini-huracan-sterrato/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APu1kqk2ppaQiMAgBMB2JZwAAWpQi4MNor0D2CwAA/rkafI2LlPBvbI4NSwM1BCfodnbycBe5kRU2hqemXlKoOeUNBqu3pxQA",
+    "w": 1600,
+    "h": 928,
+    "role": "exterior",
+    "alt": "Lamborghini Huracán Sterrato — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Hurac%C3%A1n_Sterrato_in_Balloon_White,_rear_left.jpg"
+   },
+   {
+    "file": "/cars/lamborghini-huracan-sterrato/03.webp",
+    "small": "/cars/lamborghini-huracan-sterrato/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoYAA0APu1mqk2ppaQiMAgBMB2JYwCdACFopFPHF1ki6E2AAPPsJ076FKgn1LSbUeAZiH6I3LYlaepErj/8utLXeMZJojC3DfoByYdWe/RgAA==",
+    "w": 1600,
+    "h": 902,
+    "role": "exterior",
+    "alt": "Lamborghini Huracán Sterrato — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Hurac%C3%A1n_Sterrato_in_Grigio_Hati_with_roofrack,_rear_left.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "lamborghini-urus-performante",
+  "model": "Lamborghini Urus Performante",
+  "images": [
+   {
+    "file": "/cars/lamborghini-urus-performante/05.webp",
+    "small": "/cars/lamborghini-urus-performante/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JZwAAUpyYPGaWemEm6iAA/pao5Pm/GWEF0Lsz0WLrQEH3PLZyWy4Ohu3HjcTl6N6I/vEjgAA=",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Lamborghini Urus Performante — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_(2023)_(53321824432).jpg"
+   },
+   {
+    "file": "/cars/lamborghini-urus-performante/01.webp",
+    "small": "/cars/lamborghini-urus-performante/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBQCdASoYABIAPu1ep06ppKMiMBgMATAdiWkAACn16b3Eq1WBboGyvlor+3ntS3wAAP7Q3VR7RKS/sOPC/0bEiX6QCLV5ma5ZdwZO8AHN7duWH8BzzjNrjC9SpW8qljQSh7+JicJFroQgAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Lamborghini Urus Performante — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_(2024)_(53621749681).jpg"
+   },
+   {
+    "file": "/cars/lamborghini-urus-performante/02.webp",
+    "small": "/cars/lamborghini-urus-performante/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBQCdASoYABIAPu1krFAppSQisBgIATAdiWUAv+wQqojOlv066soYUq4kEJyDvbcAAP7lL6gyB2n5OSdb8CNPDNWSbD1mJ0069hAZvSPAK8ICeGcQPB1Oxmx7dCpCHuQAD04pItLcxDn0lLAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Lamborghini Urus Performante — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_(2024)_(53621749741).jpg"
+   },
+   {
+    "file": "/cars/lamborghini-urus-performante/03.webp",
+    "small": "/cars/lamborghini-urus-performante/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwBACdASoYABIAPu1kqU2ppaOiMBgMATAdiWcAy6QGHGU3oMXT/v2OhE5sgAD19dSAg+RMcRZwT/N2E9swrCq6gCim7M3SBKPoptJpYmh/5Vtbpls0GPKZ/UAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Lamborghini Urus Performante — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_(2024)_(53621960053).jpg"
+   },
+   {
+    "file": "/cars/lamborghini-urus-performante/04.webp",
+    "small": "/cars/lamborghini-urus-performante/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwBACdASoYABIAPuVep02pJSOiN/VYASAciWcAzFgNpAN3y4pIG4xTgh6JLCmSyuAAnrDKG7eOAU3KqVrOE6YmnEah5sTFzUTuHsUUyCWsO7ic0lXD59hYld9bZXyXAjpwAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Lamborghini Urus Performante — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_Performante_(2024)_(53622082989).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mercedes-amg-gt-63",
+  "model": "Mercedes-AMG GT 63 4MATIC+",
+  "images": [
+   {
+    "file": "/cars/mercedes-amg-gt-63/04.webp",
+    "small": "/cars/mercedes-amg-gt-63/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASoYABIAPu1kqU2ppaOiMAgBMB2JZgCdGarAXUMFki1ZBqV2oSKnHoAA8b5sYBMj6sfF0qDU+qUBxTVpVANONTp8YtG22CB534qhHDXD/uYn66T6IclB1QCV4YSQ2sqtWUAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG GT 63 4MATIC+ — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_63_4MATIC%2B_Coup%C3%A9_(C192)_rear.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-gt-63/02.webp",
+    "small": "/cars/mercedes-amg-gt-63/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABAAPu1oqk6ppiQiMAgBMB2JQBYdhBx0db3R907gAAD94eFtqe70nKx5ubEqRYg9tU7vXh6WWTbGcevLDmtvCrl6LUeBtL+WmsnLoAA=",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Mercedes-AMG GT 63 4MATIC+ — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C192_GT_63_S_E_Performance_IMG_9255.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-gt-63/03.webp",
+    "small": "/cars/mercedes-amg-gt-63/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABwAwCdASoYAAwAPu1Ct1apoqakGAEwHYlAE6ACeCyoiQZ/78AA+iyVgRQHUSOoj1CQH5iYz9qc5H10daQgq3/IG6/9mZkYoAA=",
+    "w": 1600,
+    "h": 769,
+    "role": "exterior",
+    "alt": "Mercedes-AMG GT 63 4MATIC+ — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C192_GT_63_S_E_Performance_IMG_9255_(cropped).jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-gt-63/01.webp",
+    "small": "/cars/mercedes-amg-gt-63/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBQCdASoYABIAPuVio02pJaMiMAwBIByJaACdMoRiu9YAtmmGw/KzNsQ9NTPpljugAADNETDKovl7EMsnK0ffIKpw9yn6Ki6ja3HQExzuD+gXPauS5QUBA3tc+J/qfb9mcpXySvD0Z6rXhyP7DeFr6p3kb8+s2vCAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG GT 63 4MATIC+ — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_63_4MATIC%2B_Coup%C3%A9_(C192)_(6).jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-gt-63/05.webp",
+    "small": "/cars/mercedes-amg-gt-63/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABIAPuVgpU2pJaOiN/VYASAciUAYz4EP4mcHOB2ZrHJMAAD+y+Y+kRPIyaRSIeUqZ90Bie4L472xzgOzWoHOyp2aSK+xcq22fOUUq4BPCY+M6pBv8UX4ot5CC26zGAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG GT 63 4MATIC+ — exterior view",
+    "credit": "Damian B Oh",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C192_GT_63_PRO_4MATIC%2B_(3).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mercedes-amg-g-63",
+  "model": "Mercedes-AMG G 63",
+  "images": [
+   {
+    "file": "/cars/mercedes-amg-g-63/01.webp",
+    "small": "/cars/mercedes-amg-g-63/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQBACdASoYABEAPu1mq04ppaQiMAgBMB2JZQDDrCDh3DOT6VTNp3gztPxbIB2UAAD+d0jTz0+uR+i4/arz7Ipm1yBnoqEuvTuljxcgOS592NOzYyVKSngfL7eBH3/DOY5U3DzgAAA=",
+    "w": 1600,
+    "h": 1136,
+    "role": "exterior",
+    "alt": "Mercedes-AMG G 63 — exterior view",
+    "credit": "M 93",
+    "licence": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G_63_AMG_(W_463,_3._Facelift)_%E2%80%93_Frontansicht,_7._August_2012,_Stuttgart.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-g-63/03.webp",
+    "small": "/cars/mercedes-amg-g-63/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBQCdASoYABIAPulmqk2pJiQiMBgMASAdCWUAv+wNsevFEtyWwPueFiuaxMGpLk7AAP7iLRMqp6meCnLFhVhOrS82Af4Nlwa4dmT7Za0X8tA6XjPsoxqz1+1y5YT49t6YXHrUe4IScdAiKbDUk9G36jnIAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG G 63 — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mercedes-AMG_G_63_(W463)_ver.wrapped_automobile.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-g-63/04.webp",
+    "small": "/cars/mercedes-amg-g-63/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABIAPu1kqU2ppaQiMAgBMB2JQBUeg8GZGsUwkcz+Qn0hnIIkbwAA+XRiNwBPlR1FjhlwFH/rWpmJmv8F+JaDXAw2UZntt6uaZ7XFG62lF6DialoiAA/Cvn/2jS0HnUvQK23nsAA=",
+    "w": 1600,
+    "h": 1198,
+    "role": "exterior",
+    "alt": "Mercedes-AMG G 63 — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_rearview_of_Mercedes-AMG_G_63_(W463)_ver.wrapped_automobile.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-g-63/02.webp",
+    "small": "/cars/mercedes-amg-g-63/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JYgAASTxJoZAGQiuiddgA/atxPotNA2b52Hnlxe4tnhG0f6u+dyiocecpFXWoSdxVAoHI2iohNAmVkWNXkmhgNU9GqoAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Mercedes-AMG G 63 — exterior view",
+    "credit": "Jiří Sedláček",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_63_AMG_at_Legendy_2014.JPG"
+   },
+   {
+    "file": "/cars/mercedes-amg-g-63/05.webp",
+    "small": "/cars/mercedes-amg-g-63/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBQCdASoYABIAPu1kqk2ppaQiMBgMATAdiUAYG4I+zX4uo0iUZcKOF859GxunbtK2/vwA4ePuXU5og/JQvcuLW499ue9lAQ4aSzwMti2QnzgsVE2JYUD5Igp4unYQNqfZcG6xjvHM3W/E36jjYQiZeEODaAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG G 63 — exterior view",
+    "credit": "JamesYoung8167",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G-Class_W463_II_63_AMG_Sanming_01_2022-08-02.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mercedes-amg-sl-63",
+  "model": "Mercedes-AMG SL 63 4MATIC+",
+  "images": [
+   {
+    "file": "/cars/mercedes-amg-sl-63/01.webp",
+    "small": "/cars/mercedes-amg-sl-63/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYABAALrV2u12jqampiYC0SygGN6Ho8azQ3k2AQAD97TQHAzgnIuxCvSM3WRWTOHiJPGab05Z/KXd/JEstwVb9SJFodPrnAAA=",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Mercedes-AMG SL 63 4MATIC+ — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_Classic-Days_2022_DSC_0078.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-sl-63/02.webp",
+    "small": "/cars/mercedes-amg-sl-63/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAAwAPu1krU2ppaSiMAgBMB2JZwAAQfIMEj5R6h2PNPGAAP10dzvQw8JgsPYTLD67kkeT/u6Em5ca9eIEbi7VL07FE1z2xrN0vdYAAAA=",
+    "w": 1600,
+    "h": 770,
+    "role": "exterior",
+    "alt": "Mercedes-AMG SL 63 4MATIC+ — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_1X7A7444.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-sl-63/03.webp",
+    "small": "/cars/mercedes-amg-sl-63/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAAwAPu1mqk2ppaQiMAgBMB2JZwDE2Benf1YL7LOF1AAAyxPmnuwDX1wej9jpP8DVatRjrNcAxZC0WYmGZgFQxfrAziFeFTMc0AAA",
+    "w": 1600,
+    "h": 793,
+    "role": "exterior",
+    "alt": "Mercedes-AMG SL 63 4MATIC+ — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_IMG_7374.jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-sl-63/04.webp",
+    "small": "/cars/mercedes-amg-sl-63/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoYABIAPu1iqU2ppaOiMAgBMB2JaACdMtDB5MOXH4xcwI3c9kyLM24AAP3h4W+jM7pMxdmwoawJ1ecT4iu/ja4q6o6/dOy3V2Kg4b6k8hIS7L4OoCTqvR19NNRJl+NZRCRpgCs0sSjAJVfcvJaO6FxvozGU5eGXAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG SL 63 4MATIC+ — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_4MATIC%2B_(R232)_(4).jpg"
+   },
+   {
+    "file": "/cars/mercedes-amg-sl-63/05.webp",
+    "small": "/cars/mercedes-amg-sl-63/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASoYABIAPu1cqE2ppKQiN/VYATAdiUAXz1AA15jdqy+duthwi6Y/baGQtgAAzernAmNwzZD65OrDc7+T0/SC9fb7elyoZOxVIvsdNGZQYkecxKLwnEuPjJpSUJUG8PeWPg/NtaNYgjL6oIZJed1DAAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Mercedes-AMG SL 63 4MATIC+ — exterior view",
+    "credit": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_4MATIC%2B_(R232).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "bmw-m4-competition",
+  "model": "BMW M M4 Competition xDrive",
+  "images": [
+   {
+    "file": "/cars/bmw-m4-competition/01.webp",
+    "small": "/cars/bmw-m4-competition/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYAAwAPu1iqU2ppaOiMAgBMB2JZgAAUuy9qC/voAt2lj0AAM2R+M/4Nnoim26gclgbqVeY9/lF98fT81t8tBIXgyy18wutobeQ7nJ6uZELso8o4AA=",
+    "w": 1600,
+    "h": 823,
+    "role": "exterior",
+    "alt": "BMW M M4 Competition xDrive — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg"
+   },
+   {
+    "file": "/cars/bmw-m4-competition/02.webp",
+    "small": "/cars/bmw-m4-competition/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1kqU2ppaQiMAgBMB2JYgAASlEdjVKNQ4Jf3BAA1vDWkT3hTr/rqmcYhwXIUeKk05eqRVojWZ4xE5DIJ4M8XlSy+QgK4KEj3S9CNAT91pU8pAAA",
+    "w": 1600,
+    "h": 1068,
+    "role": "exterior",
+    "alt": "BMW M M4 Competition xDrive — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_Competition_1X7A0305.jpg"
+   },
+   {
+    "file": "/cars/bmw-m4-competition/03.webp",
+    "small": "/cars/bmw-m4-competition/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYAAwAPu1Ct1apoqakGAEwHYllAMoAF56D6OgSyPR1AAD+rDhwva4UxJ2qDlpFKPzDlSCtqHyNz/XuJkU+mwmTm1R/IUtgr4iJtKAA",
+    "w": 1600,
+    "h": 801,
+    "role": "exterior",
+    "alt": "BMW M M4 Competition xDrive — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_Competition_1X7A6103.jpg"
+   },
+   {
+    "file": "/cars/bmw-m4-competition/04.webp",
+    "small": "/cars/bmw-m4-competition/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoYAAwAPu1mqk2ppaQiMAgBMB2JZwAAUjLE8QJA8rwAAP7AdjKQZYvleJTgCp9CrH8QFad17Rl4DyBn0gmxX+Lgj1jQr9PYonfj4SqaaoQAAA==",
+    "w": 1600,
+    "h": 831,
+    "role": "exterior",
+    "alt": "BMW M M4 Competition xDrive — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_Competition_IMG_4892_retouched.jpg"
+   },
+   {
+    "file": "/cars/bmw-m4-competition/05.webp",
+    "small": "/cars/bmw-m4-competition/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYAAwAPu1orU6ppiSiMAgBMB2JQBbZAkQFFMcmBSc88AD+J25lSzN8HzlPipPVE1+cxhGUm6gKJm7TBPO0oO1CICMFBis3Gy8u0KUVDsQ3qYAA",
+    "w": 1600,
+    "h": 832,
+    "role": "exterior",
+    "alt": "BMW M M4 Competition xDrive — exterior view",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_M4_COMPETITION_(G82)_China_(3).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "ferrari-sf90-stradale",
+  "model": "Ferrari SF90 Stradale",
+  "images": [
+   {
+    "file": "/cars/ferrari-sf90-stradale/01.webp",
+    "small": "/cars/ferrari-sf90-stradale/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYAA0APu1kqk2ppaQiMAgBMB2JaACsMoACYqaSiT7xOgAA4Yv7noWTfX5sLfmzY2cNK9avpZsMM/pc/u+/BLUSMcCZtZsAMXR8lGAWLe/IY3GWKsf+9/IWohgAAA==",
+    "w": 1600,
+    "h": 889,
+    "role": "exterior",
+    "alt": "Ferrari SF90 Stradale — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Stradale,_red_-_front_left.jpg"
+   },
+   {
+    "file": "/cars/ferrari-sf90-stradale/02.webp",
+    "small": "/cars/ferrari-sf90-stradale/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYAA0APu1mqk2ppaQiMAgBMB2JZwCw7Bwp6QgCcFMdUZgAAP5W1Be2qPuHLhk0r21vxi36cZmIs6TedM+hw+2/va0gcGi7/6RNoAAA",
+    "w": 1600,
+    "h": 879,
+    "role": "exterior",
+    "alt": "Ferrari SF90 Stradale — exterior view",
+    "credit": "pelican-actor",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Stradale_Assetto_Fiorano_front.png"
+   },
+   {
+    "file": "/cars/ferrari-sf90-stradale/05.webp",
+    "small": "/cars/ferrari-sf90-stradale/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JagCdIExCq9Vx4ZPsoNNznAAA/eNfLspyldlSGoymvCXVZbPGNld8RLobV0RhzRX4AxRTO83kpik/gtgC7g1wOi1rZZDkegtSLYw4AAA=",
+    "w": 1600,
+    "h": 1004,
+    "role": "exterior",
+    "alt": "Ferrari SF90 Stradale — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Stradale_in_Bridgehampton,_front_left.jpg"
+   },
+   {
+    "file": "/cars/ferrari-sf90-stradale/03.webp",
+    "small": "/cars/ferrari-sf90-stradale/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JQBOnKAAaSxW1geJCXFAlDYAA/IAOIaUSeqcKlypmvXS8n8U5o2prFThaZDyoh84bGW5AN8hwNbdYdANEcZB6gAA=",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Ferrari SF90 Stradale — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Stradale_(2021)_(52570203442).jpg"
+   },
+   {
+    "file": "/cars/ferrari-sf90-stradale/04.webp",
+    "small": "/cars/ferrari-sf90-stradale/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JQBOgA2zzt7f26ft/SEvAAN1xz/Ve7HbjeZFuV4nX30ejr63t4U7568KBtnltmNKVDL8zzujM/IDHclXgstQvo7QgsAAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Ferrari SF90 Stradale — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_Stradale_(2021)_(52570668361).jpg"
+   }
+  ],
+  "card": {
+   "index": 2,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "lamborghini-revuelto",
+  "model": "Lamborghini Revuelto",
+  "images": [
+   {
+    "file": "/cars/lamborghini-revuelto/03.webp",
+    "small": "/cars/lamborghini-revuelto/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYAA4APu1iqk2ppaQiMAgBMB2JZQDG9CGacrQ3SFnxBR0VQQAA+6JBgeKVwbknTsfGVdhQYO1krE2XCJw68qA46uMuK2nJHNeUJKORyXPjRnoTWaAAAA==",
+    "w": 1600,
+    "h": 962,
+    "role": "exterior",
+    "alt": "Lamborghini Revuelto — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1101.jpg"
+   },
+   {
+    "file": "/cars/lamborghini-revuelto/04.webp",
+    "small": "/cars/lamborghini-revuelto/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZwDMHCHPgAMHjKYbI+bAAP7kWREX4+nhQz/YwTgN4yZ2baIiKlG54t0n7wVFGNQa5Fn5wtIlF/ZsSCefsAAA",
+    "w": 1600,
+    "h": 866,
+    "role": "exterior",
+    "alt": "Lamborghini Revuelto — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1103.jpg"
+   },
+   {
+    "file": "/cars/lamborghini-revuelto/05.webp",
+    "small": "/cars/lamborghini-revuelto/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASoYABMAPulep02pJSOiN/VYASAdCWkAAC32mYDTq5bzLtez+xvtfoLRJ7emAAD+6dJZ4FdQaw74GXHKXhuwJ+RzZY95C0Qotm4gx60D0SfaMdiTjDPzxhq7xn3jMZPnU+NbPpV5BdFAihAA",
+    "w": 1600,
+    "h": 1263,
+    "role": "exterior",
+    "alt": "Lamborghini Revuelto — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1367.jpg"
+   },
+   {
+    "file": "/cars/lamborghini-revuelto/01.webp",
+    "small": "/cars/lamborghini-revuelto/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoYABAAPu1krU6ppaSiMAgBMB2JZQC7ABo3RUn82xqLmRETwAD+40UFz84kRew68FeiSeS7+U1npHgwn1jdz8bOLWkYCI3pzyeNnWoagAA=",
+    "w": 1600,
+    "h": 1064,
+    "role": "exterior",
+    "alt": "Lamborghini Revuelto — exterior view",
+    "credit": "David Merrett from Daventry, England",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_(53877996613).jpg"
+   },
+   {
+    "file": "/cars/lamborghini-revuelto/02.webp",
+    "small": "/cars/lamborghini-revuelto/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwBACdASoYABIAPu1qsFCppaSiqAqpMB2JZwDQVAyZiwkmNmQrtV335zbql30AAPyy16psn2sCDNvB7FQ583pXVDLEFL/Np4aPS9gqa/qFNms4/YbQhyg4FOPDoqkVKbTu/AAA",
+    "w": 1600,
+    "h": 1192,
+    "role": "interior",
+    "alt": "Lamborghini Revuelto — interior view",
+    "credit": "Aos.1905",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_(interior)_at_EV_LIFE_KOBE_2026.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "bentley-continental-gt-speed",
+  "model": "Bentley Continental GT Speed",
+  "images": [
+   {
+    "file": "/cars/bentley-continental-gt-speed/01.webp",
+    "small": "/cars/bentley-continental-gt-speed/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAwAPu1Ct1apoqakGAEwHYljAJ0AFVLDNRM+FBrgYAAA/nFgOCJr3npjT/Lp5lRI+rvpqWNJmR8jXCf6Uf8oD5xSDTykSAAAAA==",
+    "w": 1600,
+    "h": 818,
+    "role": "exterior",
+    "alt": "Bentley Continental GT Speed — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_(4th_gen.)_IMG_0553.jpg"
+   },
+   {
+    "file": "/cars/bentley-continental-gt-speed/02.webp",
+    "small": "/cars/bentley-continental-gt-speed/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAAwAPu1oqk6ppiQiMAgBMB2JYwAAXkKY0o2daZJgAPueQl1+PzdDVDuBXmG3+ehIoTuBSYEYYaDGIdFJRCLa91gAAA==",
+    "w": 1600,
+    "h": 808,
+    "role": "exterior",
+    "alt": "Bentley Continental GT Speed — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_(4th_gen.)_IMG_0556.jpg"
+   },
+   {
+    "file": "/cars/bentley-continental-gt-speed/03.webp",
+    "small": "/cars/bentley-continental-gt-speed/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQBACdASoYABIAPu1qsFCppaSiqAqpMB2JZwDNhApxzyGM7BFTmx5DN997a3stuAD3peC11znpD17zonXL2AWVrCWytY0GVvct2buTiEL/AAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Bentley Continental GT Speed — exterior view",
+    "credit": "Mathious Ier",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed_(1).jpg"
+   },
+   {
+    "file": "/cars/bentley-continental-gt-speed/04.webp",
+    "small": "/cars/bentley-continental-gt-speed/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwBACdASoYABIAPuFgpk2opiOiMAwBEBwJaQDJTCEa2NpxYzxeDDul1AAA99O4pbe0vEKTb6S7OQLJTsVfnOHNR6jx7UyrGScu51ili0Ss3jcAAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Bentley Continental GT Speed — exterior view",
+    "credit": "Mathious Ier",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_Speed,_Vend%C3%B4me_place.jpg"
+   },
+   {
+    "file": "/cars/bentley-continental-gt-speed/05.webp",
+    "small": "/cars/bentley-continental-gt-speed/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwBACdASoYABIAPulkpU2pJiOiMAwBIB0JaQDLaCKpEzJcZpqTvBf4VViVqeYAAPfTmCnrqzOdCB82XaXXF6SmgbeNjaSYinIaFNvAUMoAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Bentley Continental GT Speed — exterior view",
+    "credit": "Mathious Ier",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_in_Vend%C3%B4me_place_(2).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "bentley-bentayga-speed",
+  "model": "Bentley Bentayga Speed",
+  "images": [
+   {
+    "file": "/cars/bentley-bentayga-speed/01.webp",
+    "small": "/cars/bentley-bentayga-speed/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAAoAPu1mq04ppaQiMAgBMB2JQBOgDTDLP/sxUCeWsQAA/uzhY24j0cb5J8CWQujwKOaTodNvcYvOIi2ZbdKXdLzYswwqorT4AAAA",
+    "w": 1600,
+    "h": 658,
+    "role": "exterior",
+    "alt": "Bentley Bentayga Speed — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed_Genf_2019_1Y7A5018.jpg"
+   },
+   {
+    "file": "/cars/bentley-bentayga-speed/02.webp",
+    "small": "/cars/bentley-bentayga-speed/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JYgCdACG+rSFjOQSmG+EgAP7O1ao7KX3Bzu3ZB/dIb3By9A7uCXAcSWx8P+GnvZtCD0xjDy4JDH1daaKbAtgOsAA=",
+    "w": 1600,
+    "h": 1068,
+    "role": "exterior",
+    "alt": "Bentley Bentayga Speed — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1032).jpg"
+   },
+   {
+    "file": "/cars/bentley-bentayga-speed/03.webp",
+    "small": "/cars/bentley-bentayga-speed/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYABAAPu1orU6ppiSiMAgBMB2JbACdAB6JrXEtgI8xrWdPIAD+6UMKd+ychnWRqq3rAX9WZAnDl3GrFt4x6Ah6eiA76Cx0qOo+78ixEtgJvNNNk4AAAA==",
+    "w": 1600,
+    "h": 1069,
+    "role": "exterior",
+    "alt": "Bentley Bentayga Speed — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed_Genf_2019_1Y7A5882.jpg"
+   },
+   {
+    "file": "/cars/bentley-bentayga-speed/04.webp",
+    "small": "/cars/bentley-bentayga-speed/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZgCdMoMYNcAAvo+gi09CnhVxGAAA/i+imaDkcW+0axYr+IszHtrh9GWjCg8kyM/7S+yudvC8UBjWMnMhlcL0POTsjATbj2oZviVpYbpbowAA",
+    "w": 1600,
+    "h": 1069,
+    "role": "exterior",
+    "alt": "Bentley Bentayga Speed — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed_Genf_2019_1Y7A5885.jpg"
+   },
+   {
+    "file": "/cars/bentley-bentayga-speed/05.webp",
+    "small": "/cars/bentley-bentayga-speed/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JZACdEf/gPGCXUhjBtLAA/uL6sVBssES9DBUeK4zww5eoDseOFoaZF/vK2kegeX98OimG2tDNEeNc8XyxdWdvbHTi0AAA",
+    "w": 1600,
+    "h": 1069,
+    "role": "exterior",
+    "alt": "Bentley Bentayga Speed — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Speed_Genf_2019_1Y7A5886.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "rolls-royce-ghost",
+  "model": "Rolls-Royce Ghost",
+  "images": [
+   {
+    "file": "/cars/rolls-royce-ghost/02.webp",
+    "small": "/cars/rolls-royce-ghost/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoYABAALrV2u12jqampiYC0SzgABTQPuj0MfLwSLwAA/NDn2d6iIbE8TAr6HyKXKj38VOxC1r8kt54SpKL2CZxlYBFAAA==",
+    "w": 1600,
+    "h": 1063,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost 2020 — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_Series_II_IMG_2927.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-ghost/06.webp",
+    "small": "/cars/rolls-royce-ghost/06-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYAA8APu1qrU8ppiQiMAgBMB2JZQAAXEaTk1N4P4fk81IAAP5bK31tt9sz7LcF8HyP8z6F/BxiAT6ew2uABS4XcM1kx9qU0DAVUpTYMOACzeZtQUAAAA==",
+    "w": 1600,
+    "h": 1000,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost 2020 — exterior view",
+    "credit": "Rutger van der Maar",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Rolls-Royce_Ghost.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-ghost/01.webp",
+    "small": "/cars/rolls-royce-ghost/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASoYABIAPuVipE2pJiOiMAwBIByJZQDDcBmCU0Cw1567hhzH8TmdIAAA+6pstaVpIrcar/s+scRCkJ8h8Ksi9pQn4P2etc2vSWp2xwBYFPSgX3o2+os6p2rFeSk7cV8VcAAAAA==",
+    "w": 1600,
+    "h": 1177,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost — exterior view",
+    "credit": "Liam Walker",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Rolls-Royce_Ghost_V12_4X4_Automatic_6.75.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-ghost/05.webp",
+    "small": "/cars/rolls-royce-ghost/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASoYABIAPuVipE2pJiOiMAwBIByJZQDDcBmCU0Cw1567hhzH8TmdIAAA+6pstaVpIrcar/s+scRCkJ8h8Ksi9pQn4P2etc2vSWp2xwBYFPSgX3o2+os6p2rFeSk7cV8VcAAAAA==",
+    "w": 1600,
+    "h": 1177,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost 2020 — exterior view",
+    "credit": "Liam Walker",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Rolls-Royce_Ghost_V12_4X4_Automatic_6.75.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-ghost/03.webp",
+    "small": "/cars/rolls-royce-ghost/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoYABAAPu1kq04ppaQiMAgBMB2JQBOmXkBfWgLETCXREeE2AAD3fRFcOnMW716KrvdDHawYfn/VMderjpl9Gtr8WLwQbanBweMBQAAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost 2020 — exterior view",
+    "credit": "Giftzwerg 88",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_Series_II,_Motorworld_B%C3%B6blingen_353.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-ghost/04.webp",
+    "small": "/cars/rolls-royce-ghost/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoYABAAPu1orU6ppiSiMAgBMB2JYwCsMoADC4D9JPXhnRTtObwAAP7n+ZRPcEOzmRvYPRaMOzvjnOkX83jilIa/XUFWOJVU2k6HDWntzXEZJBIytrHR8uowqbb7gAAA",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Rolls-Royce Ghost 2020 — exterior view",
+    "credit": "Giftzwerg 88",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_Series_II,_Motorworld_B%C3%B6blingen_356.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "rolls-royce-spectre",
+  "model": "Rolls-Royce Spectre",
+  "images": [
+   {
+    "file": "/cars/rolls-royce-spectre/05.webp",
+    "small": "/cars/rolls-royce-spectre/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAgCdASoYABAAA4BaJYwAAZao13bvux3GNlZ2AAD+JeIxltRkwMt5ujtwQcZMRLYAj/DbkFbB1ddkK7+OS8x2TSIGZUc8X+IN7lcDORbcQgAA",
+    "w": 1600,
+    "h": 1068,
+    "role": "exterior",
+    "alt": "Rolls-Royce Spectre — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spectre_IAA_2023_1X7A0754.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-spectre/04.webp",
+    "small": "/cars/rolls-royce-spectre/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYAA0APu1kq04ppaQiMAgBMB2JQBOgA9i9DOj5Mdz5prgAAP3ilyHfOtVGy5EeGNYPWVoQNEKb33iOAkRxUSYR0vYxGXCTzk2V1UNkSoXrQg+qc20lsAAA",
+    "w": 1600,
+    "h": 874,
+    "role": "exterior",
+    "alt": "Rolls-Royce Spectre — exterior view",
+    "credit": "User3204",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Rolls-Royce_Spectre.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-spectre/01.webp",
+    "small": "/cars/rolls-royce-spectre/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQBACdASoYABIAPu1kqk2ppaQiMBgMATAdiWUAxNgQZpt2Ke3VMfFz/Aan+Rv2AAD77pGm2jurN6X2H/VIq7w9G8cHZW/5TuNBX7sZmqVuksTE0gkBNCywDTt13uNgZLldQHgXgAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Spectre — exterior view",
+    "credit": "RpM Tartar",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Spectre_Model.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-spectre/02.webp",
+    "small": "/cars/rolls-royce-spectre/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoYABIAPu1mqk2ppaQiMAgBMB2JZQDMHAmvTfKtEv+p6O24v9QAAP7r51rBHal05eMs15JaEbBwKrEv5zBcUURbDqqSmAOHnGj5/41KUlEyOgrykwK72JdVbF8OAAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Spectre — exterior view",
+    "credit": "JustAnotherCarDesigner",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Spectre_001.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-spectre/03.webp",
+    "small": "/cars/rolls-royce-spectre/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQBACdASoYABIAPuFgpk2opaOiMAwBEBwJZQDIXBn6RFfC7JA2x70/H7+q6wAAy+8f2lYBl93R87XIqxyPNNqzuZ77MGmeM4+ZoW5iNRbQLYtWrqL8XQBP+3dWHwtIU4rfDfrK4AA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Spectre — exterior view",
+    "credit": "JustAnotherCarDesigner",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Spectre_002.jpg"
+   }
+  ],
+  "card": {
+   "index": 1,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "porsche-cayenne-turbo-gt",
+  "model": "Porsche Cayenne Turbo GT",
+  "images": [
+   {
+    "file": "/cars/porsche-cayenne-turbo-gt/01.webp",
+    "small": "/cars/porsche-cayenne-turbo-gt/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPu1yrU+pp6QiMAgBMB2JZQC7ABt3PlMng6YBLAAA/iMDP4UVkmObmbdYC+GP/cAwTRbTog/Jui3/8WdmnQeo2acTN2Y8/HaJRVicLPNewAA=",
+    "w": 1600,
+    "h": 1056,
+    "role": "exterior",
+    "alt": "Porsche Cayenne Turbo GT — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Turbo_GT_(2023)_(53778553311).jpg"
+   },
+   {
+    "file": "/cars/porsche-cayenne-turbo-gt/02.webp",
+    "small": "/cars/porsche-cayenne-turbo-gt/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYABAAPu1krU2ppaSiMAgBMB2JYwCsAAf8gFmm7BoAAM3Rt/pSEwronR0+KGd4MXDnfrSvm/plaSMvrCu8S/uie3RLC6KF1DE9vgGYcSzl0n+zI5cjgAAA",
+    "w": 1600,
+    "h": 1066,
+    "role": "exterior",
+    "alt": "Porsche Cayenne Turbo GT — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Turbo_GT_(2023)_(53778763348).jpg"
+   },
+   {
+    "file": "/cars/porsche-cayenne-turbo-gt/03.webp",
+    "small": "/cars/porsche-cayenne-turbo-gt/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC+T3gAkyTyYilkruAZNc9oAP6rB3H5EF45TuLfoJ8o/fMjiCUqsC1TmBcljPcrA77kbifdG8XVfOQT8KxTm0AAAA==",
+    "w": 1600,
+    "h": 1052,
+    "role": "exterior",
+    "alt": "Porsche Cayenne Turbo GT — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Turbo_GT_(2026)_(55212191572).jpg"
+   },
+   {
+    "file": "/cars/porsche-cayenne-turbo-gt/05.webp",
+    "small": "/cars/porsche-cayenne-turbo-gt/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoYAA8APu1qrU8ppiQiMAgBMB2JZwDG9BuCxnRp1ekn3eqgAP7AQoP4reZybsF8CEajHRZtpJjZrU7Xt87Ys7dw5y0o+DzIwmIosh/AmkPAAA==",
+    "w": 1600,
+    "h": 983,
+    "role": "exterior",
+    "alt": "Porsche Cayenne Turbo GT — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Turbo_GT_Auto_Zuerich_2021_IMG_0298.jpg"
+   },
+   {
+    "file": "/cars/porsche-cayenne-turbo-gt/04.webp",
+    "small": "/cars/porsche-cayenne-turbo-gt/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBQCdASoYABEAPu1oq04ppiQiMAgBMB2JZwDE2Bu1GMrO0yC0xi3Es/sBw8521c/AAP7ujD53JyQbUK0z+q3bAc1z6FlS5dKajpWaj+qTh9YJxd6EJsRJ0AA=",
+    "w": 1600,
+    "h": 1111,
+    "role": "exterior",
+    "alt": "Porsche Cayenne Turbo GT — exterior view",
+    "credit": "MrWalkr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Turbo_GT.jpg"
+   }
+  ],
+  "card": {
+   "index": 3,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "rolls-royce-cullinan",
+  "model": "Rolls-Royce Cullinan",
+  "images": [
+   {
+    "file": "/cars/rolls-royce-cullinan/01.webp",
+    "small": "/cars/rolls-royce-cullinan/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBACdASoYABIAPu1kp04ppaMiMBgMATAdiWcAACAp1nHdOFZLgC/Gqoai0jkwAP4H2/UPfFsomJ5TpYw9H7R54PYnPxSuMg043WVyQaCfJ3Bc6Vc7WPkGB6JX+ipT/KEWMYF/IS7f5prGGhwAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Cullinan — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_002.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-cullinan/02.webp",
+    "small": "/cars/rolls-royce-cullinan/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBQCdASoYABIAPu1mp04ppaMiMBgMATAdiWcAxvQPL0ma6lgweqnx+sBRFRdIvdZjQADJy43ZiFuhSM6jnjqMQrCKHWMvvxZoSQvqKDMB2L2HcwTfUakmSc7MdaGCLEkZcyMQ5qo9HigsT+AAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Cullinan — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_001.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-cullinan/03.webp",
+    "small": "/cars/rolls-royce-cullinan/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwBACdASoYABIAPt1Wp02opKOiN/qoARAbiWcAy9aAA0HXCAYS+rj5rih6/b+pYAAAzYQJlYy/0tzyeGgacKnxSQtLFlIAfmP1GB03/RDeXIxdl7IQ9kePVjNIhwU6XqcPIyiWudAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Cullinan — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_003.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-cullinan/04.webp",
+    "small": "/cars/rolls-royce-cullinan/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwBACdASoYABIAPu1qsFAppiSiqAqpMB2JZwAAJpyCZMsk568X/rzelOQOUADE0Kz4tMGwaW1GRQYS6i3+J69cEZOl9NvHc90TLJ4VnuT9L0TYEbDqyOIAAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Cullinan — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_005.jpg"
+   },
+   {
+    "file": "/cars/rolls-royce-cullinan/05.webp",
+    "small": "/cars/rolls-royce-cullinan/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQBACdASoYABIAPtlgpE2oJiOiN/qoAQAbCWkAzuwWMFQyEnAUdB1Z2N6RJXAA+eMUiZVTiuwCVM0xGullJ4cHzJazjDazKTdClILnJeEgAAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Rolls-Royce Cullinan — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_004.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mclaren-720s",
+  "model": "McLaren 720S",
+  "images": [
+   {
+    "file": "/cars/mclaren-720s/01.webp",
+    "small": "/cars/mclaren-720s/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAA0APu1kq04ppaQiMAgBMB2JZQCzgCHSssKj31G9OpAA/s1jjmu0xLxfYDA2udxdxDIq3flrZs+mmPnmmtnkKqQAAA==",
+    "w": 1600,
+    "h": 900,
+    "role": "exterior",
+    "alt": "McLaren 720S — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3405).jpg"
+   },
+   {
+    "file": "/cars/mclaren-720s/02.webp",
+    "small": "/cars/mclaren-720s/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAA0APu1yrU+pp6QiMAgBMB2JYwC+SF/xx3xCtXwAAP7diaajlvsXDjnV2h+W0ey2bIT/X6yBiJQ6fDlGPJJdBupz8CVhkunQFLq5awOCvzAeobgAAA==",
+    "w": 1600,
+    "h": 900,
+    "role": "exterior",
+    "alt": "McLaren 720S — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3406).jpg"
+   },
+   {
+    "file": "/cars/mclaren-720s/03.webp",
+    "small": "/cars/mclaren-720s/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoYABAAPu1orU2ppqSiMAgBMB2JZwDLLCB5DbK+nxJDkyNuAAD+1qrsU3iQqt++GjyDcC5ZF9RZ00PFfhKKaBl5p7v10iWUNPEvXzUAAAA=",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "McLaren 720S — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_720S,_IAA_2017,_(1Y7A3409).jpg"
+   },
+   {
+    "file": "/cars/mclaren-720s/05.webp",
+    "small": "/cars/mclaren-720s/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APu1krU2ppaSiMAgBMB2JaQAAW9M17ewFy5zjvLAA/sPAEEBUna1DEIyDvg9Bue7yygZV5G/8aB3ldV1Whj0N6EAA",
+    "w": 1600,
+    "h": 988,
+    "role": "exterior",
+    "alt": "McLaren 720S — exterior view",
+    "credit": "Ermell",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mclaren_720S_PA280973-PSD.jpg"
+   },
+   {
+    "file": "/cars/mclaren-720s/04.webp",
+    "small": "/cars/mclaren-720s/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwBACdASoYABEAPu1iqE2ppaOiMAgBMB2JZwDL4B2DRhCF6/l3JMpsW3V+AAD971opb7oab11yAUFljhWMyrLKL38ezr2meUY+MDSV22VqHrugtxA9JDnFJEAAAA==",
+    "w": 1600,
+    "h": 1106,
+    "role": "exterior",
+    "alt": "McLaren 720S — exterior view",
+    "credit": "Ermell",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maclaren_720S_PA280972-PSD.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mclaren-750s",
+  "model": "McLaren 750S",
+  "images": [
+   {
+    "file": "/cars/mclaren-750s/04.webp",
+    "small": "/cars/mclaren-750s/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoYAA0APu1mqk2ppaQiMAgBMB2JQBdgAmdqSd66NwAA98PFiuSllIVjuZaSGJdJK+sbUG7zy2TAxGnrFLs4IecFcViESwD1lnxe+aEzMlm/QAAA",
+    "w": 1600,
+    "h": 900,
+    "role": "exterior",
+    "alt": "McLaren 750S — exterior view",
+    "credit": "茅野ふたば",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mini_GT_McLaren_750S_Spider_(Cirrus_Grey)_-_front_view.jpg"
+   },
+   {
+    "file": "/cars/mclaren-750s/05.webp",
+    "small": "/cars/mclaren-750s/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA4APu1kqk4ppaQiMAgBMB2JQBOgA+fzEcIcXTLSeAAA/ldYDyJrpaiQl6FXNgII9DmbGuRiPUjPn6OzZA7juKc38/jxGsD4iefBxN+9kaCIVMo3AAAA",
+    "w": 1600,
+    "h": 939,
+    "role": "exterior",
+    "alt": "McLaren 750S — exterior view",
+    "credit": "Aos.1905",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_750S_JC96_(front_three-quarter_view1)_at_Japan_Mobility_Show_Kansai_2025.jpg"
+   },
+   {
+    "file": "/cars/mclaren-750s/03.webp",
+    "small": "/cars/mclaren-750s/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQBACdASoYABIAPu1krFAppSQisBgIATAdiWoAuwAOIzLfsu0yVNCs2LqRiLevyAD9bd12GmJR1xffVd74fNVO2UvA92jADNY2nCrLoawdpzvrg7ajw/cVWyyEq0EATuTbo5RlrKy/QA0erqw51UHNeGQIfXyu14AAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "McLaren 750S — exterior view",
+    "credit": "Aos.1905",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_750S_(Rear).jpg"
+   },
+   {
+    "file": "/cars/mclaren-750s/01.webp",
+    "small": "/cars/mclaren-750s/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYABAAPu1iqk2ppaQiMAgBMB2JYwCdACE7drFUgPIu2ICtwAD92VNeyu+mL/rhqsYtOfE9Si4Ob2JRujrp2X5arBf9Ym5EEtg4PyVEGuR1UlxaggA=",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "McLaren 750S — exterior view",
+    "credit": "Trans-nyan",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_McLaren_750S_Nero_Black_Front_Three_Quarter_at_McLaren_Seattle.jpg"
+   },
+   {
+    "file": "/cars/mclaren-750s/02.webp",
+    "small": "/cars/mclaren-750s/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZAC2yF/cDhxBFdyFkTYAAP77m0BkepRktzgUe1M/+3F2PAPfLIwfX6pLT6fLaBsKQLZhwNN6YRzxGM58Yq1yHxb6dRvULZa+KmEv+9QAAA==",
+    "w": 1600,
+    "h": 902,
+    "role": "interior",
+    "alt": "McLaren 750S — interior view",
+    "credit": "Aos.1905",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_a_McLaren_750S_(Japanese_specification).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "aston-martin-db12",
+  "model": "Aston Martin DB12",
+  "images": [
+   {
+    "file": "/cars/aston-martin-db12/01.webp",
+    "small": "/cars/aston-martin-db12/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYABAAPu1krU2ppaSiMAgBMB2JZQAAUz4ZhpOF+0W0wLcgAP7D+TwrgasAalneTb1JLALnAYTxFyJ3AA9rO+Pb7y0XeWlq4gdeIzmd+UDugfwA",
+    "w": 1600,
+    "h": 1068,
+    "role": "exterior",
+    "alt": "Aston Martin DB12 — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_1X7A1921.jpg"
+   },
+   {
+    "file": "/cars/aston-martin-db12/03.webp",
+    "small": "/cars/aston-martin-db12/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoYAA8APu1krU6ppaSiMAgBMB2JQBOgAj85mfqK4NFwAP1Gz3YzS94M+QYdrEYzjoMqnS8S1Ytgm0JtXKvsMfjTERAZf7kdGXT740AA",
+    "w": 1600,
+    "h": 1024,
+    "role": "exterior",
+    "alt": "Aston Martin DB12 — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Aston_Martin_DB12_in_Storm_Purple,_front_right.jpg"
+   },
+   {
+    "file": "/cars/aston-martin-db12/02.webp",
+    "small": "/cars/aston-martin-db12/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQC/OCIACn3r+Zt4Xl53ygAA8bp3U8/RV+EpYWQO+ZwcR3zUNj0XL6bZzHhGQaMRjMBKR6hjt1gSKJXgAA==",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Aston Martin DB12 — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_Volante_IMG_9314.jpg"
+   },
+   {
+    "file": "/cars/aston-martin-db12/05.webp",
+    "small": "/cars/aston-martin-db12/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYAA8APu1kqk2ppaQiMAgBMB2JZQAAW7TeiHNMaothgAD82SmW5knLHsFct+iHW/LYAt8HIQC2FgN6pZvNTM9lh9qZ9uzAuN4v+pgA",
+    "w": 1600,
+    "h": 1024,
+    "role": "exterior",
+    "alt": "Aston Martin DB12 — exterior view",
+    "credit": "Charles from Port Chester, New York",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_Coup%C3%A9_(2024)_(53766737280).jpg"
+   },
+   {
+    "file": "/cars/aston-martin-db12/04.webp",
+    "small": "/cars/aston-martin-db12/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBQCdASoYABIAPu1irVAppSQisBgIATAdiWcAzFgQtkTUa+fpTpKjnYEoKLXRM3qCdgAA/uM3rr6Se4wqJfX/rqA+njenyc9xSvxn+S4ZhtTVA0wjKEFAjqGk2EUyoGBigAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Aston Martin DB12 — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_MArtin_DB12,_Auto_2025,_Zurich_(20251029-P1073709).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "aston-martin-vantage",
+  "model": "Aston Martin Vantage",
+  "images": [
+   {
+    "file": "/cars/aston-martin-vantage/05.webp",
+    "small": "/cars/aston-martin-vantage/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYAA8APu1iqk2ppaQiMAgBMB2JbACdLwABrc94xGO27MCaZQAA/pTCkjHiyCYa+CHutN/vYBKFD623Js8c3DdpebFhqAj/mrAXIf821e3fa1qdpsoGc49QAAA=",
+    "w": 1600,
+    "h": 1000,
+    "role": "exterior",
+    "alt": "Aston Martin Vantage — exterior view",
+    "credit": "Ethan Llamas",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Aston_Martin_Vantage,_front_right,_05-12-2024.jpg"
+   },
+   {
+    "file": "/cars/aston-martin-vantage/01.webp",
+    "small": "/cars/aston-martin-vantage/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYABAAPu1krU6ppaSiMAgBMB2JYgCdAGBjX6suf4VcsN5xAAD+975lmj8nL9y1uiGQx7PFfbxMow0PQM4EAHWumSlotLIq15Y5BR0onnTFYzVz+VAAAA==",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Aston Martin Vantage — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vantage,_BAS_24,_Brussels_(P1170499-RR).jpg"
+   },
+   {
+    "file": "/cars/aston-martin-vantage/02.webp",
+    "small": "/cars/aston-martin-vantage/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQBACdASoYABAAPu1krU6ppaSiMAgBMB2JQAAK//y9Xfc1FhVtn9uIAAD326qZFgus0RLnK5LLeeGlXXKESveQg6ouwhh1mMxzN65UptAAAA==",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Aston Martin Vantage — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_V12_Vantage_Roadster,_BAS_24,_Brussels_(P1170219-RR).jpg"
+   },
+   {
+    "file": "/cars/aston-martin-vantage/04.webp",
+    "small": "/cars/aston-martin-vantage/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYABAALrV2u12jqampiYC0SxgE6ZQZdKOEv60mmQy9YXpAAP1uY0m99ocoNdnOwu0b8XDrOi73tRL9eUCxI1dV4OEYXs92qu+oRGe6kr8U7ExAAAA=",
+    "w": 1600,
+    "h": 1065,
+    "role": "exterior",
+    "alt": "Aston Martin Vantage — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_V8_Vantage_Roadster_IMG_8846.jpg"
+   },
+   {
+    "file": "/cars/aston-martin-vantage/03.webp",
+    "small": "/cars/aston-martin-vantage/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQBACdASoYABIAPu1irFAppSQisBgIATAdiUAVHoFsEBMzqrRllDPQ/AYB9kdU+AD95mQYOHkOOJ/AR20/RzXeEGmfFkqj+AkrWQZOHzOeOH+wh7J9R1mucOrgMSTGGiaf5BRj4AAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Aston Martin Vantage — exterior view",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_V12_Vantage_Roadster,_BAS_24,_Brussels_(P1170220-RR).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "audi-rs-e-tron-gt",
+  "model": "Audi RS e-tron GT",
+  "images": [
+   {
+    "file": "/cars/audi-rs-e-tron-gt/03.webp",
+    "small": "/cars/audi-rs-e-tron-gt/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAAoAPu1yrU+pp6QiMAgBMB2JZQAAV9927+R87cEr+SqAAN7/HzncedXpDaoQ6wLoqd5T2kU9tU6QiVaJfv4UwCdg4QAA",
+    "w": 1600,
+    "h": 689,
+    "role": "exterior",
+    "alt": "Audi RS e-tron GT — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_IAA_2021_1X7A0128.jpg"
+   },
+   {
+    "file": "/cars/audi-rs-e-tron-gt/04.webp",
+    "small": "/cars/audi-rs-e-tron-gt/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAwCdASoYAA0APu1yrU+pp6QiMAgBMB2JZwAAUvHyXBEQJmbAAP4z2S3YjMbXJTp3mFcWMTsTjYxQ+RjXZf+uYW8Mypgl8vIX2/WY6Zl4XiplJm74n8qAAAA=",
+    "w": 1600,
+    "h": 849,
+    "role": "exterior",
+    "alt": "Audi RS e-tron GT — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_Auto_Zuerich_2023_1X7A1112.jpg"
+   },
+   {
+    "file": "/cars/audi-rs-e-tron-gt/05.webp",
+    "small": "/cars/audi-rs-e-tron-gt/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAwAPu1krU2ppaSiMAgBMB2JQAALa9GjrHNq39kN4IAA+mbr6Zi9r8pvv2FoPD6hImrbaQ6vbJj69Ul/Fb9CNolFO3h7c8AAAA==",
+    "w": 1600,
+    "h": 815,
+    "role": "exterior",
+    "alt": "Audi RS e-tron GT — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_1X7A1874.jpg"
+   },
+   {
+    "file": "/cars/audi-rs-e-tron-gt/01.webp",
+    "small": "/cars/audi-rs-e-tron-gt/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBQCdASoYABIAPu1oqk6ppiQiMAgBMB2JZQDLpCHhhRDupp69INUWWNkvYnrfuFYYAAD+6NHm8UZR++WtOg0jk0cYBA4XGGnxv8ipTE2LSC4hQl9W3hYMtshwKJ+tGRzZ81u3Wril7cwA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Audi RS e-tron GT — exterior view",
+    "credit": "Nimda01",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_quattro_(rear_view).jpg"
+   },
+   {
+    "file": "/cars/audi-rs-e-tron-gt/02.webp",
+    "small": "/cars/audi-rs-e-tron-gt/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQBACdASoYABIAPu1iqk2ppaQiMAgBMB2JZwDKtCH+RGbdJx+HkzHyvtQP0OuwAAD+o2/4+Iyx4cQ5JSvEoweguruVJJvsb9ojt09Ic98zId4eJgrdqwECylOmCZlPYUa5ZWCsAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Audi RS e-tron GT — exterior view",
+    "credit": "Nimda01",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_quattro_(front_view).jpg"
+   }
+  ],
+  "card": {
+   "index": 1,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "audi-rs6-avant",
+  "model": "Audi RS6 Avant Performance",
+  "images": [
+   {
+    "file": "/cars/audi-rs6-avant/01.webp",
+    "small": "/cars/audi-rs6-avant/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBadBDsFxK8dBegN6zqznAAA/rH1rALl2c7Cl2hFiPdVlfyah+k7KHi4CnckrbgTPGOCBn7H0qIcrgPuvwFsC4AAAA==",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "Audi RS6 Avant Performance — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Audi_RS6_Avant_4.0_Front_End.jpg"
+   },
+   {
+    "file": "/cars/audi-rs6-avant/02.webp",
+    "small": "/cars/audi-rs6-avant/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAA4APu1krU2ppaSiMAgBMB2JQBWABDT/uVjuCBmXGWDAAP35aHGPSGmLTnjxTV3MyClqEXhP3D+RuteHOTLvJ5MyvdY/n3DmKu1kkAA=",
+    "w": 1600,
+    "h": 928,
+    "role": "exterior",
+    "alt": "Audi RS6 Avant Performance — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Audi_RS6_Avant_4.0_Front.jpg"
+   },
+   {
+    "file": "/cars/audi-rs6-avant/03.webp",
+    "small": "/cars/audi-rs6-avant/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYABAAPu1yrU+pp6QiMAgBMB2JZwAAW6WnE/2jOSXR29AA/qdl9+hB0saKh6aojBwVueZm1AFn9e8yo3TzBsIDAAA=",
+    "w": 1600,
+    "h": 1059,
+    "role": "exterior",
+    "alt": "Audi RS6 Avant Performance — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray,_front_right.jpg"
+   },
+   {
+    "file": "/cars/audi-rs6-avant/04.webp",
+    "small": "/cars/audi-rs6-avant/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZwAAI4NXxn/rKTQA/s69EuVKx7IXP48AiVvoH8GrTVM39g1m+zH3G33Al/T4vL8AAA==",
+    "w": 1600,
+    "h": 1033,
+    "role": "exterior",
+    "alt": "Audi RS6 Avant Performance — exterior view",
+    "credit": "Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray,_rear_right.jpg"
+   },
+   {
+    "file": "/cars/audi-rs6-avant/05.webp",
+    "small": "/cars/audi-rs6-avant/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQBACdASoYAAsAPu1kq04ppaQiMAgBMB2JZACdACFeYmsn24c87KfAPBqAAPsYM9jIFJWsaAxkwRbWLjx8s7sZx4mdSKA/AXUDI2oJZajhL/5GD5kpd/o/FqqTZRAA",
+    "w": 1600,
+    "h": 733,
+    "role": "exterior",
+    "alt": "Audi RS6 Avant Performance — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_Nogaro_Edition_TFSi_MHEV_Quattro_4.0_Front.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "maserati-mc20",
+  "model": "Maserati MC20",
+  "images": [
+   {
+    "file": "/cars/maserati-mc20/05.webp",
+    "small": "/cars/maserati-mc20/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA8APu1mq04ppaQiMAgBMB2JZQCdIMgCarTvSKY1C2kAAP6XWLp/jQItr/NUl1TnMHW715YycqmNH9ils1Bf+StP+tlmZmOGmJRKjf3hKmBwHJGJ6GAAAAA=",
+    "w": 1600,
+    "h": 986,
+    "role": "exterior",
+    "alt": "Maserati MC20 — exterior view",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_IAA_2021_1X7A0087.jpg"
+   },
+   {
+    "file": "/cars/maserati-mc20/01.webp",
+    "small": "/cars/maserati-mc20/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwBACdASoYABIAPuFWpk2opCOiN/qoARAcCWcAAFCm9V4Dkt8dgGL1Hcav7Fs3yIAA/uRZBIxxOEAITsv2F3KpBTMvPYyPdzGkZqkfgoS4bt0frSNxj984MOSrdXeY0py1ZYVgAAA=",
+    "w": 1440,
+    "h": 1080,
+    "role": "exterior",
+    "alt": "Maserati MC20 — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_001.jpg"
+   },
+   {
+    "file": "/cars/maserati-mc20/02.webp",
+    "small": "/cars/maserati-mc20/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQBACdASoYABIAPu1gqE4ppSOiMBgMATAdiWcAxNgNxa2KDGMV/tvzvg0moaAA8lO2FMA3HdJl6p822ciQEq7ei0Ql8BmGn6axgTp4/Jd2+4sj1OkOlRB+F6MAHp3DfXoEbRh0wpn4byrxHgXFdKAhtPqAAA==",
+    "w": 1440,
+    "h": 1080,
+    "role": "exterior",
+    "alt": "Maserati MC20 — exterior view",
+    "credit": "Jengtingchen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_003.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "bmw-xm-label",
+  "model": "BMW XM",
+  "images": [
+   {
+    "file": "/cars/bmw-xm-label/01.webp",
+    "small": "/cars/bmw-xm-label/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JaQAATvaBuKp/yLXAwAD+Ideo3Ytt93rwodaETW/RHfifu1ohnI2qaDGVgm6CUwFCmIbN3CAAAA==",
+    "w": 1600,
+    "h": 898,
+    "role": "exterior",
+    "alt": "BMW XM 1X7A6874",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_1X7A6874.jpg"
+   },
+   {
+    "file": "/cars/bmw-xm-label/02.webp",
+    "small": "/cars/bmw-xm-label/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JaQAAW+k2epAL+PggAAD+o8mkZvaqr528n1Cl+MChU7BMc1/ZMPIAAAA=",
+    "w": 1600,
+    "h": 1067,
+    "role": "exterior",
+    "alt": "2023-04-08-BMW XM starring",
+    "credit": "Wikisympathisant",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-04-08-BMW_XM_starring.jpg"
+   },
+   {
+    "file": "/cars/bmw-xm-label/04.webp",
+    "small": "/cars/bmw-xm-label/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZQAASrUO3dOoyUAA/tA6O/F9jXQth5MY0mCnWHniFYvHNn1y6dISIIAAAA==",
+    "w": 1600,
+    "h": 1011,
+    "role": "exterior",
+    "alt": "BMW XM (G09) China",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_China.jpg"
+   },
+   {
+    "file": "/cars/bmw-xm-label/05.webp",
+    "small": "/cars/bmw-xm-label/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZgC7AB5f/j8aR8J7+AP6kAD+7ERH94MZ5/mKctYnCEi0oBgydeCXakAtvoJmMkunNsz7nu/gs+pa2Ercw5G3vaWQAA==",
+    "w": 1600,
+    "h": 972,
+    "role": "exterior",
+    "alt": "BMW XM (G09) China (3)",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_China_(3).jpg"
+   },
+   {
+    "file": "/cars/bmw-xm-label/03.webp",
+    "small": "/cars/bmw-xm-label/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwBACdASoYABIAPtleo02oJaMiN/qoAQAbCWcAAFtroNx3f1HMufi+hLBJksKAAP7umltaDcKxro/yPLJpzF3WFkkdZaHpguRTPtnbSg1m3iq2BdaYqej5ELAAAA==",
+    "w": 1600,
+    "h": 1209,
+    "role": "exterior",
+    "alt": "BMW XM (G09) China (2)",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_China_(2).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "mclaren-artura",
+  "model": "McLaren Artura",
+  "images": [
+   {
+    "file": "/cars/mclaren-artura/01.webp",
+    "small": "/cars/mclaren-artura/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoYAA0APu1qrU8ppiQiMAgBMB2JQAALf5gx+aHPzVAA/ulYmlHSqRp0BYlHiObp7Op+v/+J/lLInpofrKNql1IEJeTZm08yTN5LWFI/DFHrphzxfMgAAA==",
+    "w": 1600,
+    "h": 866,
+    "role": "exterior",
+    "alt": "McLaren Artura — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_Artura_IMG_0527.jpg"
+   },
+   {
+    "file": "/cars/mclaren-artura/02.webp",
+    "small": "/cars/mclaren-artura/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoYAA4APu1kqk4ppaQiMAgBMB2JQBOmUABYPsBuKiNN4gTUYwAA/ebYRaAdOr+FARraKwhOh9VedZuRmlila25asW9vA/Wtd+luhjxPJkYZwNXXn8wydoW3VM0AAA==",
+    "w": 1600,
+    "h": 938,
+    "role": "exterior",
+    "alt": "McLaren Artura — exterior view",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_Artura_IMG_0534.jpg"
+   },
+   {
+    "file": "/cars/mclaren-artura/03.webp",
+    "small": "/cars/mclaren-artura/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JZACdACDn+0lz0UwAAP1orpn9ebzcy5misEDRzKGd6uBEvvMl6nf/uh1P39ag7BtoyvMQnjWHEfFeKVZTLYfdpQAAAA==",
+    "w": 1600,
+    "h": 928,
+    "role": "exterior",
+    "alt": "McLaren Artura — exterior view",
+    "credit": "Calreyn88",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_McLaren_Artura.jpg"
+   },
+   {
+    "file": "/cars/mclaren-artura/04.webp",
+    "small": "/cars/mclaren-artura/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBQCdASoYACEAPuVkpE2pJiOiNVgIASAciWYAwzRFVCl44A6Ut5iFc/t5V0N1zrqGfbK4AAD44ol9EOxx1aCTyCin9jYy6dR3uZRDEBJV3AU5KJXniEJu71KP5AlOt+dF/dqvBQZoptCGdxFQQOZTr/ItHPBPUtlf/greTxwqdwaMt6pxc4EIjnh3h//IHFrZ2cG4X5J5ojnm/kJCQidoivxeJdXAAAA=",
+    "w": 1600,
+    "h": 2191,
+    "role": "exterior",
+    "alt": "McLaren Artura — exterior view",
+    "credit": "Calreyn88",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_McLaren_Artura_2.jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "range-rover-sport-sv",
+  "model": "Range Rover Sport SV",
+  "images": [
+   {
+    "file": "/cars/range-rover-sport-sv/05.webp",
+    "small": "/cars/range-rover-sport-sv/05-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwBACdASoYABIAPu1mqk8ppaOiKA1RMB2JZwDH5A8ISqU8vXyFsVyjeE5jshTAAP5+AxFzVnsgFsN75hiWTnU8nZIxWlNH7eNlmfCffLwJXVP8ygdQCAYKq524BczLU50Rz4GykAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Range Rover Sport SV, Auto 2024, Zurich (PANA0787)",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV,_Auto_2024,_Zurich_(PANA0787).jpg"
+   },
+   {
+    "file": "/cars/range-rover-sport-sv/01.webp",
+    "small": "/cars/range-rover-sport-sv/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYABIAPu1qqk6ppiOiMAgBMB2JaQAAW9F9NZbITx+6jsoAAP55NHn5HA9FZkh/msntMwsTeQaP+ZAvBVYrKnVW0ULbuPbl3LiQxnCAAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Range Rover Sport SV Edition One L461 Carbon Bronze Matte (31)",
+    "credit": "Damian B Oh",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(31).jpg"
+   },
+   {
+    "file": "/cars/range-rover-sport-sv/02.webp",
+    "small": "/cars/range-rover-sport-sv/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwBACdASoYABIAPu1eq1AppKOisBgIATAdiWkA0BgL3Nw5Oc2jKJgznO6qF+1gAP7u3nZOWAM3QIBVBudT2YNbY/9ZqJ9uOHpBkaEna3eFZ5OPpYDbIphY4eluAy8Bd/EWjF3AAAA=",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Range Rover Sport SV Edition One L461 Carbon Bronze Matte (33)",
+    "credit": "Damian B Oh",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(33).jpg"
+   },
+   {
+    "file": "/cars/range-rover-sport-sv/03.webp",
+    "small": "/cars/range-rover-sport-sv/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoYABIAPuVio02pJaMiMAwBIByJaQAAUMSvoXsblCiUiNBORcb0r4AA/dID84ReKSSPR4mRM055UY03TpZc2YhpL4YyZ/BLHZqq30ecXy7U6IFAmDphAAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Range Rover Sport SV Edition One L461 Carbon Bronze Matte (34)",
+    "credit": "Damian B Oh",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(34).jpg"
+   },
+   {
+    "file": "/cars/range-rover-sport-sv/04.webp",
+    "small": "/cars/range-rover-sport-sv/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwBACdASoYABIAPtlcpE2oJSOiN/qoAQAbCWcAAD/BBbSRtgVg7cHfbKyJsBHHIzAA/ty4ZavG/HZGvVhGtW7OoJM8iZ42YqNaHPnGY+5kQOdJwNop4CAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "Range Rover Sport SV Edition One L461 Carbon Bronze Matte (32)",
+    "credit": "Damian B Oh",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(32).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ },
+ {
+  "slug": "bmw-m3-competition",
+  "model": "BMW M3 Competition",
+  "images": [
+   {
+    "file": "/cars/bmw-m3-competition/01.webp",
+    "small": "/cars/bmw-m3-competition/01-800.webp",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAAwAPu1Ct1apoqakGAEwHYlAFh2DcGGiPzDni/wPZoPAAP6HJ0ocnUMPZOS8g+o8BWr+L/oZulRMRzmsL1YUDcCfi0QI+1Y8mQgAAAA=",
+    "w": 1600,
+    "h": 813,
+    "role": "exterior",
+    "alt": "BMW M3 Competition — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M3_Competition_Automatic_3.0_Front.jpg"
+   },
+   {
+    "file": "/cars/bmw-m3-competition/02.webp",
+    "small": "/cars/bmw-m3-competition/02-800.webp",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYAAwAPu1qrU8ppiQiMAgBMB2JYwCdACB4xXF0g9/u9NoBAAD+zCp+GHgdj0gx0rd0Js7oDJkIsZGYNaFDOPTPqGzZ5h2WPaKjrMNbWhLDwAAA",
+    "w": 1600,
+    "h": 838,
+    "role": "exterior",
+    "alt": "BMW M3 Competition — exterior view",
+    "credit": "Vauxford",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M3_Competition_Automatic_3.0_Rear.jpg"
+   },
+   {
+    "file": "/cars/bmw-m3-competition/03.webp",
+    "small": "/cars/bmw-m3-competition/03-800.webp",
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASoYABIAPt1YpU2opSOiN/qoARAbiWcAAFJI008+wQf5CIgl8lAAAPvf7L/e7VNXREKcMu+zp/KfYOnNAD2trKQYnbvOT9e3YmxCUOy12rP8YoJ2gAAAAA==",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "BMW M3 Competition — exterior view",
+    "credit": "Damian B Oh",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_G80_M3_Competition_Alpine_White_(1).jpg"
+   },
+   {
+    "file": "/cars/bmw-m3-competition/04.webp",
+    "small": "/cars/bmw-m3-competition/04-800.webp",
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoYABIAPuVgpU2pJaOiMAwBIByJZwAAYcWWK+ElE/vC5c1eTR/FJfAA/UIMc4ghM5lpG3AxQSZERcLqDW0TkpkDGk8lMseRyvyBlXTtZyvR2j9y/d0ewAAA",
+    "w": 1600,
+    "h": 1200,
+    "role": "exterior",
+    "alt": "BMW M3 Competition — exterior view",
+    "credit": "Damian B Oh",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_G80_M3_Competition_Alpine_White_(2).jpg"
+   }
+  ],
+  "card": {
+   "index": 0,
+   "rule": "designated exterior lead frame, checked by eye; grid uses only this frame, full-car framing (crop-4)"
+  }
+ }
+]
